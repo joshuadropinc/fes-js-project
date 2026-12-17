@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/8685c41807.js"></script>
+    <title>Document</title>
+</head>
+<body>
+  <nav> 
+    <div class="logo">
+      <div class="logo__title">Josh's Movie List</div>
+      <img class="logo__img" src="\assets\R.png" alt="Logo">
+    </div>
+    <form class="search__form" id="searchForm">
+      <div class="search__form--group">
+        <input
+        class="search__form--input"
+        type="text"
+        id="searchInput"
+        placeholder="Search movies..."
+        required
+        />
+        <button class="search__form--button" type="submit" aria-label="Search">
+            <svg
+              class="search__form--icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </button>
+      </div>
+    </form>
+  </nav>
+  <main>
+    <div class="controls">
+      <p id="resultsInfo" class="results__info"><span>Showing:</span></p>
+      <div>
+        <label for="sortSelect">Sort:</label>
+        <select id="sortSelect" class="sort-select" onchange="filterMovies(event)">
+          <option value="default">Default</option>
+          <option value="a-z">A - Z</option>
+          <option value="z-a">Z - A</option>
+          <option value="newest">Newest</option>
+          <option value="oldest">Oldest</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="movies__grid" id="moviesGrid"></div>
+  </main>
+  <footer class="resultsFooter">
+    <p>© 2024 Josh's Movie List. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
